@@ -1,0 +1,292 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  background-color: #d4c7b6;
+  align-items: center;
+  justify-self: center;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  /* padding: 10px 10px; */
+  border-bottom-left-radius: 5rem;
+  border-bottom-right-radius: 5rem;
+  background-color: rgb(224, 214, 186);
+}
+nav img {
+  width: 3rem;
+  height: 3rem;
+}
+nav h1 {
+  font-size: 3rem;
+  color: rgb(0, 0, 0);
+  font-family: "Times New Roman", Times, serif;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 1rem;
+}
+nav ul li {
+  margin: 5%;
+}
+nav ul a:hover {
+  color: rgb(132, 98, 55);
+}
+#moreButton {
+  padding: 0.5rem;
+  color: aliceblue;
+  margin-left: 2rem;
+  border-radius: 1rem;
+  background-color: rgb(149, 115, 71);
+  border: 0.2rem rgb(149, 115, 71) solid;
+}
+#moreButton:hover {
+  background-color: aliceblue;
+  color: black;
+}
+a {
+  text-decoration: none;
+  color: rgb(4, 4, 4);
+  font-size: 1.4rem;
+}
+.main {
+  color: rgb(10, 10, 10);
+  display: flex;
+  padding: 2%;
+  justify-content: space-evenly;
+  margin: 5%;
+  /* border-radius: 25px; */
+  /* background-color: rgb(208, 189, 151); */
+}
+.tag {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 3.5rem;
+  font-style: italic;
+  font-weight: 550;
+  margin: 2rem;
+}
+.intro {
+  margin: 2rem;
+  font-style: italic;
+  font-size: 1rem;
+}
+.main .images img {
+  width: 400px;
+  height: 400px;
+  border-radius: 25px;
+  display: inline;
+}
+.startButton {
+  padding: 1rem;
+  margin-left: 2rem;
+  border-radius: 1rem;
+  background-color: rgb(149, 115, 71);
+  border: 0.2rem rgb(149, 115, 71) solid;
+  color: aliceblue;
+}
+.startButton:hover {
+  background-color: aliceblue;
+  color: black;
+}
+.learnMoreButton {
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 1rem;
+  background-color: rgb(255, 255, 255);
+  border: 0.2rem rgb(149, 115, 71) solid;
+}
+.learnMoreButton:hover {
+  background-color: rgb(180, 157, 128);
+  color: aliceblue;
+}
+#second {
+  background-color: rgb(239, 235, 222);
+  height: 35rem;
+  width: 100%;
+  /* border-radius: 1rem; */
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 1.5rem;
+}
+.cards {
+  display: flex;
+  padding: 1rem;
+  overflow: auto;
+}
+#vedant,
+#buddhism,
+#stoicism,
+#taoism {
+  background-color: rgb(180, 157, 128);
+  font-size: 1.2rem;
+  margin: 0.5rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  height: 17rem;
+  width: 15rem;
+  /* justify-items: left; */
+}
+#vedant:hover {
+  box-shadow: -0.5rem 1rem 5rem rgba(0, 0, 0, 0.2);
+}
+#buddhism:hover {
+  box-shadow: -0.5rem 1rem 5rem rgba(0, 0, 0, 0.2);
+}
+#stoicism:hover {
+  box-shadow: -0.5rem 1rem 5rem rgba(0, 0, 0, 0.2);
+}
+#taoism:hover {
+  box-shadow: -0.5rem 1rem 5rem rgba(0, 0, 0, 0.2);
+}
+#vedant img,
+#buddhism img,
+#stoicism img,
+#taoism img {
+  height: 3rem;
+  width: 3rem;
+  padding: 0.5rem;
+  border-radius: 2rem;
+}
+#vedant a:hover {
+  color: #ffffff;
+}
+#buddhism a:hover {
+  color: #ffffff;
+}
+#stoicism a:hover {
+  color: #ffffff;
+}
+#taoism a:hover {
+  color: #ffffff;
+}
+#third {
+  background-color: rgb(180, 157, 128);
+  /* background-color: rgb(239, 235, 222); */
+  height: 50rem;
+  width: 100%;
+  /* border-radius: 1rem; */
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 1.5rem;
+}
+#vivekanand,
+#adiShankar,
+#aristotle,
+#socrates,
+#buddh,
+#confucius {
+  background-color: rgb(226, 210, 190);
+  font-size: 1.2rem;
+  margin: 0.5rem;
+  /* padding: 1rem; */
+  border-radius: 1rem;
+  height: 40rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 0.2rem #ad7326 solid;
+}
+#vivekanand img,
+#adiShankar img,
+#aristotle img,
+#socrates img,
+#buddh img,
+#confucius img {
+  height: 25rem;
+  width: 20rem;
+  /* margin: 1rem; */
+  border-radius: 1rem;
+}
+#fourth {
+  background-color: rgb(105, 64, 11);
+  /* background-color: rgb(239, 235, 222); */
+  height: 45rem;
+  /* width: 100%; */
+  /* border-radius: 1rem; */
+  /* display: flexbox; */
+  justify-content: center;
+  /* align-items: center; */
+  text-align: center;
+  font-size: 1.8rem;
+  padding: 2rem;
+}
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  font-size: 1rem;
+}
+.card {
+  margin: 2rem;
+  padding: 2rem;
+}
+.card img {
+  height: 5rem;
+  width: 5rem;
+}
+#fifth {
+  background-image: linear-gradient(
+    to right,
+    rgb(222, 207, 190),
+    rgb(62, 36, 5)
+  );
+  height: 20rem;
+  /* justify-content: center; */
+  text-align: center;
+  font-size: 1.8rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  /* flex-wrap: wrap; */
+}
+#fifth a {
+  color: aliceblue;
+  background-color: #ad7326;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 0.2rem #ad7326 solid;
+}
+#fifth a:hover {
+  background-color: antiquewhite;
+  color: rgb(0, 0, 0);
+}
+#sixth {
+  background-color: rgb(105, 64, 11);
+  height: 21 rem;
+  justify-content: center;
+  text-align: center;
+  font-size: 1.8rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: row;
+}
+#sixth #one,
+#sixth #two,
+#sixth #three {
+  padding: 1rem;
+  margin: 1rem;
+  height: 20rem;
+  /* width: 50rem; */
+}
+#sixth img {
+  height: 4rem;
+  width: 4rem;
+}
+#sixth li {
+  list-style: none;
+}
+#sixth a:hover {
+  color: #ffffff;
+}
